@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>vibeVerse – Mood Generator</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <div class="logo">🌈 vibeVerse</div>
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">AI Idea Foundry</a></li>
+        <li><a href="viveVerse.html" style="color:#ffeb3b;">vibeVerse</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <button id="theme-toggle" class="theme-btn" title="Toggle Dark Mode">
+              <i class="fa-solid fa-moon"></i>
+            </button>
+        <button onclick="logout()">Logout</button>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="mood-container">
+    <h1 class="title">✨ vibeVerse – Mood-Based AI Generator</h1>
+    <p class="subtitle">Type your mood and let AI brighten your vibe 🌟</p>
+
+    <div class="generator-box">
+      <h2>Generate Content by Mood</h2>
+      <input type="text" id="moodInput" placeholder="How are you feeling today?" />
+      <button onclick="generateMoodContent()" class="generate-btn">Generate Vibe</button>
+
+      <div id="spinnerMood" class="spinner" style="display:none;"></div>
+      <div id="outputMood"></div>
+    </div>
+  </div>
+   <script src="js/theme.js"></script>
+  <script src="js/vibeverse.js"></script>
+  
+</body>
+</html>
+

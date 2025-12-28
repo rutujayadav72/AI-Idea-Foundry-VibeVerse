@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Idea Foundry</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+
+  <!-- Authentication -->
+ <div id="auth">
+  <h1>AI Idea Foundry</h1>
+   <h3>Username:</h3>
+  <input type="text" id="username" placeholder="Username or Email" required>
+  <h3>Password:</h3>
+  <input type="password" id="password" placeholder="Password" required>
+
+  <button onclick="login()">Login</button>
+  <button onclick="register()">Register</button>
+
+  <button class="google-login-btn" onclick="loginWithGoogle()">
+    <img src="google.1.jpg" alt="Google logo" class="Google-logo">Login with Google
+  </button>
+
+  <p style="font-size:14px; color:#666;">Note for Judges Demo Username and Password is submitted in additional notes.</p>
+
+  <p style="font-size:14px; color:#666;">
+    Google login / real registration is disabled in this demo.
+  </p>
+</div>
+
+
+  <!-- Idea Generator -->
+  <div id="idea-generator" style="display:none;">
+
+    <!-- Navbar -->
+    <div class="navbar">
+    <div class="logo">AI Idea Foundry & vibeVerse</div>
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">AI Idea Foundry</a></li>
+        <li><a href="viveVerse.html" style="color:#ffeb3b;">vibeVerse</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <button id="theme-toggle" class="theme-btn" title="Toggle Dark Mode">
+              <i class="fa-solid fa-moon"></i>
+            </button>
+        <button onclick="logout()">Logout</button>
+      </ul>
+    </nav>
+  </div>
+
+    <!-- Main page container: Left inputs, Right outputs -->
+    <div class="page-container">
+
+      <!-- Left Column -->
+  <div class="left-column">
+
+    <!-- Input Box 1: Full Roadmap -->
+     <div class="inputs">
+        <h2>Generate AI Idea (full roadmap)</h2>
+        <input type="text" id="title" placeholder="Idea Title">
+        <textarea id="desc" placeholder="Idea Description"></textarea>
+        <button onclick="generateIdea()">Generate Idea</button>
+        <div id="spinner" style="display:none;" class="spinner"></div>
+      </div>
+
+    <!-- Input Box 2: Idea Names -->
+    <div class="inputs">
+      <h2>Generate AI Idea Names</h2>
+      <input type="text" id="topic" placeholder="Idea Topic / Domain">
+      <button onclick="generateIdeasList()">Generate Ideas</button>
+      <div id="spinner2" style="display:none;" class="spinner"></div>
+    </div>
+
+  </div>
+      
+
+      <!-- Right Column: Outputs -->
+      <div id="output"></div>
+
+    </div>
+
+  </div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
